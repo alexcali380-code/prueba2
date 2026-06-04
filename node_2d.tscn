@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://ywbvct31yqnk"]
+
+[node name="Node2D" type="Node2D" unique_id=1086719496]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1243529922]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1933920988]
